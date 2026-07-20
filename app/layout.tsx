@@ -37,7 +37,7 @@ export default function RootLayout({
               HOME
             </Link>
             <Link
-              href="/students"
+              href="/about"
               className="text-white hover:underline mt-2 block"
             >
               ABOUT
@@ -49,7 +49,7 @@ export default function RootLayout({
               STUDENTS
             </Link>
             <Link
-              href="/students"
+              href="/contact"
               className="text-white hover:underline mt-2 block"
             >
               CONTACT
