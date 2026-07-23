@@ -30,7 +30,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <header className="bg-blue-600 text-white w-full py-4 px-8 ">
+        <header className="h-16 bg-blue-600 text-white w-full py-4 px-8 ">
           <nav className="flex items-center justify-between">
             <h1 className="text-3xl font-bold">Student Information Portal</h1>
             <Link href="/" className="text-white hover:underline mt-2 block">
